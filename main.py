@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 # The entry: a cheerful status whose numbers confess the scope creep.
-ENTRY = "I came to fix a date format and stayed to rebuild the calendar, the timezones, and one team's trust in Fridays, which remains under review."
+ENTRY = "Day one: one line. Day two: 300 lines. Day three: I deleted 299, the tests applauded, and nobody will say which line was the fix."
 
 assert 1 <= len(ENTRY) <= 280, len(ENTRY)
 
