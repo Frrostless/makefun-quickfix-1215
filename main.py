@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 # The entry: a cheerful status whose numbers confess the scope creep.
-ENTRY = 'Dana said "just flip the flag" on Monday and I did, 900 times, in 900 config files, each one documented for the auditors, who now send me a holiday card. Status: flag flipped, weekend pending.'
+ENTRY = "Status: the one-line fix is done! It now spans 41 files, 3 services, and a small ceremony where we renamed the button it was supposed to fix, twice. The button sends its regards."
 
 assert 1 <= len(ENTRY) <= 280, len(ENTRY)
 
