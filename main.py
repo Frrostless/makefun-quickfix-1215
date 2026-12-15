@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 # The entry: a cheerful status whose numbers confess the scope creep.
-ENTRY = 'Renamed "quick fix" to "Phase One" on day two; Phase Two has a roadmap, a logo, strong opinions, and a kickoff meeting you are invited to. Dress code: regret.'
+ENTRY = "I came to fix a date format and stayed to rebuild the calendar, the timezones, and one team's trust in Fridays, which remains under review."
 
 assert 1 <= len(ENTRY) <= 280, len(ENTRY)
 
